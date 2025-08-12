@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Tools Updates Assistant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Welcome Page -->
+  <section id="welcome-section" class="welcome-section">
+  <div class="welcome-content">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmNDwgWFyeYpT52RxbZQBd9nx7HI5QntO3xA&s" alt="AI News Logo" class="welcome-image" />
+    <h1>👋 Welcome to AI Updates</h1>
+    <p>Get the latest on AI tools and feature updates in one place</p>
+    <button id="view-news-btn" class="primary-btn">Show me updates</button>
+  </div>
+</section>
+
+
+  <!-- News Section -->
+  <section id="news-section" class="news-section" style="display:none;">
+    <header class="news-header">
+      <h2>Latest AI Tools News & Updates</h2>
+    </header>
+
+    <!-- Search & Refresh Controls -->
+    <div class="controls">
+      <input id="query-input" class="query-input" type="text" placeholder="Search AI news..." autocomplete="off">
+      <button id="send-btn" class="primary-btn">Search</button>
+      <button id="dark-mode-toggle" class="secondary-btn">🌙 Dark Mode</button>
+      <button id="refresh-btn" class="secondary-btn">🔄 Refresh</button>
+    </div>
+
+    <!-- News Feed -->
+    <div id="news-container" class="news-container"></div>
+  </section>
+  <button id="back-to-top" title="Back to Top">⬆</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
